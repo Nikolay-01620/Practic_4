@@ -6,6 +6,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -33,35 +34,36 @@ fun MainTopBar(
     var expanded by rememberSaveable { mutableStateOf(false) }
 
 
-    Row(
-    ) {
+    Row {
 
-        SearchBar(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(start = 10.dp, end = 10.dp),
-            inputField = {
-                SearchBarDefaults.InputField(
-                    query = query,
-                    onQueryChange = onQueryChanged,
-                    expanded = expanded,
-                    onExpandedChange = { expanded = it },
-                    placeholder = {
-                        Text("Search")
-                    },
-                    onSearch = { onSearch(query) },
-                    leadingIcon = {
-                        Icon(
-                            imageVector = Icons.Default.Search,
-                            contentDescription = null
-                        )
-                    }
-                )
-            },
-            expanded = expanded,
-            onExpandedChange = { expanded = it },
-        ) { }
     }
+
+    SearchBar(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(start = 10.dp, end = 10.dp),
+        inputField = {
+            SearchBarDefaults.InputField(
+                query = query,
+                onQueryChange = onQueryChanged,
+                expanded = expanded,
+                onExpandedChange = { expanded = it },
+                placeholder = {
+                    Text("Search")
+                },
+                onSearch = { onSearch(query) },
+                leadingIcon = {
+                    Icon(
+                        imageVector = Icons.Default.Search,
+                        contentDescription = null
+                    )
+                }
+            )
+        },
+        expanded = expanded,
+        onExpandedChange = { expanded = it },
+    ) { }
+
 }
 
 
