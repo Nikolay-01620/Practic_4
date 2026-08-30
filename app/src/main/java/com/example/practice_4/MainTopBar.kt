@@ -41,7 +41,10 @@ fun MainTopBar(
 ) {
     var expanded by rememberSaveable { mutableStateOf(false) }
 
-    Column {
+    Column(
+        modifier = Modifier
+            .padding(start = 10.dp, end = 10.dp)
+    ) {
 
         Row(
             modifier = Modifier
@@ -49,6 +52,7 @@ fun MainTopBar(
                 .padding(top = 18.dp),
         ) {
             Icon(
+                modifier = Modifier.padding(end = 10.dp),
                 painter = painterResource(R.drawable.outline_blind_24),
                 contentDescription = null
             )
@@ -61,9 +65,7 @@ fun MainTopBar(
         }
 
         SearchBar(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(start = 10.dp, end = 10.dp),
+            modifier = Modifier.fillMaxWidth(),
             inputField = {
                 SearchBarDefaults.InputField(
                     query = query,
