@@ -1,4 +1,4 @@
-package com.example.practice_4.data
+package com.example.practice_4.data.promoCards
 
 import androidx.compose.ui.graphics.Color
 
