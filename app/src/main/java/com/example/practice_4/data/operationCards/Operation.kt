@@ -2,15 +2,15 @@ package com.example.practice_4.data.operationCards
 
 import androidx.compose.ui.graphics.Color
 
-data class OperationCardsData(
+data class Operation(
     val title: String,
     val subtitle: String,
     val amount: String,
-    val categories: List<CategoryData>
+    val categories: List<Category>
 )
 
 
-data class CategoryData(
+data class Category(
     val name: String,
     val color: Color,
     val percentage: Float

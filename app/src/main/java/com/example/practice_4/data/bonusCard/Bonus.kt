@@ -1,17 +1,15 @@
 package com.example.practice_4.data.bonusCard
 
-import android.graphics.drawable.Icon
-import android.media.Image
-import androidx.compose.ui.graphics.painter.Painter
+import androidx.compose.ui.graphics.vector.ImageVector
 
-data class BonusCardData(
+data class Bonus(
     val title: String,
     val offerCounts: Int,
-    val partners: List<PartnerData>
+    val partners: List<Partner>
 )
 
 
-data class PartnerData(
+data class Partner(
     val name: String,
-    val logo: Painter
+    val logo: ImageVector
 )

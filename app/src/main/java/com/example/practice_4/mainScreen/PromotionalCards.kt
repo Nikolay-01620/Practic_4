@@ -9,7 +9,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.example.practice_4.data.promoCards.cardsData
+import com.example.practice_4.data.promoCards.promotionalData
+import com.example.practice_4.other.PromoCard
 
 @Composable
 fun PromotionalCards() {
@@ -18,7 +19,7 @@ fun PromotionalCards() {
         horizontalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         items(
-            items = cardsData,
+            items = promotionalData,
             key = { it.id }
         ) { cardData ->
             PromoCard(

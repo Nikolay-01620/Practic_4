@@ -1,6 +1,6 @@
 @file:OptIn(ExperimentalMaterial3Api::class)
 
-package com.example.practice_4.mainScreen
+package com.example.practice_4.other
 
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer

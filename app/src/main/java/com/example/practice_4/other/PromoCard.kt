@@ -1,4 +1,4 @@
-package com.example.practice_4.mainScreen
+package com.example.practice_4.other
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box

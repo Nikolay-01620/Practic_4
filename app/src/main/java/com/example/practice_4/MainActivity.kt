@@ -4,7 +4,6 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import com.example.practice_4.mainScreen.MainScreen
 import com.example.practice_4.ui.theme.Practice_4Theme
 
 class MainActivity : ComponentActivity() {
