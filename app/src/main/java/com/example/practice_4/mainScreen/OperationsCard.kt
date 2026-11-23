@@ -28,8 +28,6 @@ fun OperationsCard(data: Operation, modifier: Modifier = Modifier) {
                 .padding(16.dp)
                 .offset(x = 10.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp),
-
-
         ) {
             Text(
                 text = data.title,
