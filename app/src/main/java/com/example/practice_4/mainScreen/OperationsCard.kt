@@ -1,27 +1,29 @@
 package com.example.practice_4.mainScreen
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Card
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.practice_4.data.operationCards.CategoryData
-import com.example.practice_4.data.operationCards.OperationCardsData
+import androidx.compose.ui.unit.dp
+import com.example.practice_4.data.operationCards.Operation
 import com.example.practice_4.data.operationCards.operationsData
 
 @Composable
-fun OperationCards(data: OperationCardsData) {
+fun Card(data: Operation) {
 
-    Card() {
+    Card {
         Text(text = data.title)
         Text(text = data.subtitle)
         Text(text = data.amount)
     }
 }
 
-
 @Preview
 @Composable
-fun OperationCardsPreview() {
-    OperationCards(operationsData)
+fun CardPreview() {
+    Card(operationsData)
 }
