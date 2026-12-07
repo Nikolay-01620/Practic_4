@@ -49,9 +49,6 @@ fun AppNavHost(
         }
     }
 }
-
-
-
 @Composable
 fun NavigationBarExample(modifier: Modifier = Modifier) {
     val navController = rememberNavController()
