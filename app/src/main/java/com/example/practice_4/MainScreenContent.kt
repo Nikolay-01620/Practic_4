@@ -11,6 +11,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.example.practice_4.data.bonusCard.bonusData
 import com.example.practice_4.data.operationCards.operationsData
+import com.example.practice_4.ui.mainScreenDetails.AccountCard
 import com.example.practice_4.ui.mainScreenDetails.BonusCard
 import com.example.practice_4.ui.mainScreenDetails.OperationsCard
 import com.example.practice_4.ui.mainScreenDetails.PromotionalCards
@@ -24,7 +25,10 @@ fun MainScreenContent(
     onQueryChanged: (String) -> Unit,
     onSearch: (String) -> Unit
 ) {
-    Column(modifier = Modifier.padding(start = 10.dp, end = 10.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+    Column(
+        modifier = Modifier.padding(start = 10.dp, end = 10.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp)
+    ) {
 
         TopBar()
         SearchBar(query = query, onQueryChanged = onQueryChanged, onSearch = {})
@@ -35,5 +39,6 @@ fun MainScreenContent(
             OperationsCard(operationsData)
             BonusCard(bonusData)
         }
+        AccountCard()
     }
 }
