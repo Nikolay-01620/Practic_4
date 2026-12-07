@@ -1,4 +1,4 @@
-package com.example.practice_4
+package com.example.practice_4.screens
 
 import android.annotation.SuppressLint
 import androidx.compose.foundation.layout.Arrangement

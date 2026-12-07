@@ -42,7 +42,8 @@ fun BonusCard(data: Bonus, modifier: Modifier = Modifier) {
         Column(
             modifier = Modifier
                 .padding(16.dp),
-            verticalArrangement = Arrangement.SpaceBetween
+            verticalArrangement = Arrangement.SpaceBetween,
+            horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Row(
                 modifier = Modifier.fillMaxWidth(),

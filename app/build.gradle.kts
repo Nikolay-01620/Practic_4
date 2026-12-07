@@ -36,6 +36,9 @@ android {
 }
 
 dependencies {
+
+    implementation("androidx.navigation:navigation-compose:2.10.2") // Или другая актуальная версия
+
     implementation(libs.androidx.compose.material.icons.extended)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
