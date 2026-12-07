@@ -13,7 +13,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             Practice_4Theme {
-                MainScreen()
+                NavigationBarExample()
             }
         }
     }

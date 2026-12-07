@@ -1,4 +1,4 @@
-package com.example.practice_4.mainScreen
+package com.example.practice_4.ui.mainScreenDetails
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -10,7 +10,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.practice_4.data.promoCards.promotionalData
-import com.example.practice_4.other.PromoCard
+import com.example.practice_4.ui.mainScreenDetails.other.PromoCard
 
 @Composable
 fun PromotionalCards() {

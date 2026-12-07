@@ -1,4 +1,4 @@
-package com.example.practice_4.mainScreen
+package com.example.practice_4.ui.mainScreenDetails
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
