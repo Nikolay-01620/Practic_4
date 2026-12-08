@@ -36,7 +36,7 @@ fun PromoCard(
     ) {
         Box(
             modifier = Modifier
-                .fillMaxWidth()
+                .fillMaxWidth() // TODO Почему не fillMaxSize?
                 .background(
                     brush = Brush.verticalGradient(colors = colors)
                 )
@@ -46,7 +46,8 @@ fun PromoCard(
                 text = title,
                 color = Color.White,
                 fontWeight = FontWeight.Bold,
-                modifier = Modifier.align(Alignment.BottomStart)
+                modifier = Modifier.align(Alignment.BottomStart) // TODO не критично, но лучше всегда modifier
+            // указывать первым элементом, потому что это самый важный параметр и от него зависит то как будет элемент отображаться
             )
         }
     }

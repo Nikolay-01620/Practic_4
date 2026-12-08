@@ -16,3 +16,5 @@ fun CityScreen(modifier: Modifier = Modifier) {
         Text("Playlist Screen")
     }
 }
+
+// TODO Добавить превью в этот же файл по аналогии с MainScreenContent

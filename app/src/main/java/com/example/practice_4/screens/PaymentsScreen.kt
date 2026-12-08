@@ -16,3 +16,5 @@ fun PaymentsScreen(modifier: Modifier = Modifier) {
         Text("Album Screen")
     }
 }
+
+// TODO Добавить превью в этот же файл по аналогии с MainScreenContent
