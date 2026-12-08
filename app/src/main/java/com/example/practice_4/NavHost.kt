@@ -13,7 +13,6 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -22,8 +21,12 @@ import com.example.practice_4.data.Destination
 import com.example.practice_4.screens.ChatScreen
 import com.example.practice_4.screens.CityScreen
 import com.example.practice_4.screens.MainScreen
-import com.example.practice_4.screens.MoreScreen
+import com.example.practice_4.screens.AdditionalScreen
 import com.example.practice_4.screens.PaymentsScreen
+
+/*query = query,
+onQueryChanged = { query = it },
+onSearch = { }*/
 
 @Composable
 fun AppNavHost(
@@ -33,7 +36,10 @@ fun AppNavHost(
 ) {
     NavHost(navController, startDestination = startDestination.route) {
         composable(Destination.MainScreen.route) {
-            MainScreen()
+            MainScreen(
+                onQueryChanged = {},
+                onSearch = { }
+            )
         }
         composable(Destination.PaymentsScreen.route) {
             PaymentsScreen()
@@ -45,10 +51,11 @@ fun AppNavHost(
             ChatScreen()
         }
         composable(Destination.MoreScreen.route) {
-            MoreScreen()
+            AdditionalScreen()
         }
     }
 }
+
 @Composable
 fun NavigationBarExample(modifier: Modifier = Modifier) {
     val navController = rememberNavController()

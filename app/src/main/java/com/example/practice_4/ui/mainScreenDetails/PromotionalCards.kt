@@ -23,7 +23,7 @@ fun PromotionalCards() {
             key = { it.id }
         ) { cardData ->
             // TODO если PromoCard у тебя не используется только тут,
-            //  то лучше его вынести в этот же файл в приватную функцию
+            //  то лучше его вынести в этот же файл в приватную функцию - ( PromoCard будет использоваться только тут)
             PromoCard(
                 title = cardData.title,
                 colors = cardData.colors,

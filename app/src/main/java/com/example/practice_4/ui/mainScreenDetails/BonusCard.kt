@@ -26,7 +26,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.practice_4.data.bonusCard.Bonus
 import com.example.practice_4.data.bonusCard.Partner
-import com.example.practice_4.data.bonusCard.bonusData
+import com.example.practice_4.data.bonusCard.mockBonusData
 
 @Composable
 fun BonusCard(data: Bonus, modifier: Modifier = Modifier) {
@@ -78,20 +78,22 @@ fun BonusCard(data: Bonus, modifier: Modifier = Modifier) {
 
 @Composable
 fun PartnerIcon(partner: Partner) {
-    Icon(
-        imageVector = partner.logo,
-        contentDescription = null,
-        modifier = Modifier
-            .size(38.dp)
-            .clip(CircleShape)
-            .background(Color.LightGray)
-            .padding(8.dp)
+    partner.logo?.let {
+        Icon(
+            imageVector = it,
+            contentDescription = null,
+            modifier = Modifier
+                .size(38.dp)
+                .clip(CircleShape)
+                .background(Color.LightGray)
+                .padding(8.dp)
 
-    )
+        )
+    }
 }
 
 @Preview
 @Composable
 fun BonusCardPreview() {
-    BonusCard(bonusData, modifier = Modifier)
+    BonusCard(mockBonusData, modifier = Modifier)
 }
