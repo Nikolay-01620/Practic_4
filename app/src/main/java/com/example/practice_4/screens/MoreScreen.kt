@@ -8,7 +8,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 
 @Composable
-fun MoreScreen(modifier: Modifier = Modifier) {
+fun MoreScreen(modifier: Modifier = Modifier) { // TODO Поменять название на более явное, не понятно что обозначает приписка More, не стесняйся писать больше букв/слов)
     Box(
         modifier = Modifier.fillMaxSize(),
         contentAlignment = Alignment.Center
@@ -16,3 +16,5 @@ fun MoreScreen(modifier: Modifier = Modifier) {
         Text("Playlist Screen")
     }
 }
+
+// TODO Добавить превью в этот же файл по аналогии с MainScreenContent

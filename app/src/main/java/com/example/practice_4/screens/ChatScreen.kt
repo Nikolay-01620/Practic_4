@@ -16,3 +16,5 @@ fun ChatScreen(modifier: Modifier = Modifier) {
         Text("Songs Screen")
     }
 }
+
+// TODO Добавить превью в этот же файл по аналогии с MainScreenContent

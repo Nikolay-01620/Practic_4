@@ -31,8 +31,7 @@ fun OperationsCard(data: Operation, modifier: Modifier = Modifier) {
                 .fillMaxWidth()
                 .padding(top = 10.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
-
-            ) {
+        ) {
             Text(
                 text = data.title,
                 fontSize = 18.sp,
@@ -58,7 +57,7 @@ fun OperationsCard(data: Operation, modifier: Modifier = Modifier) {
 fun OperationsCardPreview() {
     OperationsCard(operationsData, modifier = Modifier)
 }*/
-
+// TODO у тебя файлик с карточками а превью главного экрана, надо поправить)
 @Preview(showBackground = true, name = "Expanded", device = "spec:width=411dp,height=1200dp")
 @Composable
 fun MainScreenPreview() {
