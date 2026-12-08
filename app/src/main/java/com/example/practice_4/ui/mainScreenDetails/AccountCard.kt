@@ -1,5 +1,8 @@
 package com.example.practice_4.ui.mainScreenDetails
 
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -13,11 +16,20 @@ import androidx.compose.ui.unit.dp
 @Composable
 fun AccountCard() {
 
-    Card(modifier = Modifier.fillMaxWidth()) {
-        Text(
-            text = "Карточка счета",
-            modifier = Modifier
-                .height(80.dp)
-        )
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(100.dp)
+    ) {
+
+        Column {
+            Row(horizontalArrangement = Arrangement.SpaceAround) {
+                Text(text = " р")
+                Text(text = "514,70 р")
+                Text(text = "0 р")
+            }
+            Text(text = "Black")
+            Card() { Text(text = "6159") }
+        }
     }
 }
