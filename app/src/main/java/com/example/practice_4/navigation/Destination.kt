@@ -1,17 +1,12 @@
-package com.example.practice_4.data
+package com.example.practice_4.navigation
 
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.filled.Chat
-import androidx.compose.material.icons.filled.Album
 import androidx.compose.material.icons.filled.Chat
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.LocationCity
 import androidx.compose.material.icons.filled.MoreHoriz
-import androidx.compose.material.icons.filled.MusicNote
 import androidx.compose.material.icons.filled.Payment
-import androidx.compose.material.icons.filled.PlaylistAddCircle
 import androidx.compose.ui.graphics.vector.ImageVector
-
 
 enum class Destination(
     val route: String,

@@ -24,9 +24,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.practice_4.data.bonusCard.Bonus
-import com.example.practice_4.data.bonusCard.Partner
-import com.example.practice_4.data.bonusCard.bonusData
+import com.example.practice_4.data.mainScreen.bonusCard.Bonus
+import com.example.practice_4.data.mainScreen.bonusCard.Partner
+import com.example.practice_4.data.mainScreen.bonusCard.bonusData
 
 @Composable
 fun BonusCard(data: Bonus, modifier: Modifier = Modifier) {

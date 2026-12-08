@@ -1,4 +1,4 @@
-package com.example.practice_4.data.bonusCard
+package com.example.practice_4.data.mainScreen.bonusCard
 
 import androidx.compose.ui.graphics.vector.ImageVector
 
