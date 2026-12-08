@@ -36,23 +36,21 @@ fun PromoCard(
     ) {
         Box(
             modifier = Modifier
-                .fillMaxWidth() // TODO Почему не fillMaxSize?
+                .fillMaxWidth() // TODO Почему не fillMaxSize? -  (тогда прямоугольника белого не будет)
                 .background(
                     brush = Brush.verticalGradient(colors = colors)
                 )
                 .padding(12.dp)
         ) {
             Text(
+                modifier = Modifier.align(Alignment.BottomStart),
                 text = title,
                 color = Color.White,
                 fontWeight = FontWeight.Bold,
-                modifier = Modifier.align(Alignment.BottomStart) // TODO не критично, но лучше всегда modifier
-            // указывать первым элементом, потому что это самый важный параметр и от него зависит то как будет элемент отображаться
             )
         }
     }
 }
-
 
 @Preview(showBackground = true)
 @Composable

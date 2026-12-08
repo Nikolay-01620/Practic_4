@@ -6,9 +6,10 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 
 @Composable
-fun MoreScreen(modifier: Modifier = Modifier) { // TODO Поменять название на более явное, не понятно что обозначает приписка More, не стесняйся писать больше букв/слов)
+fun AdditionalScreen(modifier: Modifier = Modifier) {
     Box(
         modifier = Modifier.fillMaxSize(),
         contentAlignment = Alignment.Center
@@ -17,4 +18,8 @@ fun MoreScreen(modifier: Modifier = Modifier) { // TODO Поменять наз�
     }
 }
 
-// TODO Добавить превью в этот же файл по аналогии с MainScreenContent
+@Preview
+@Composable
+fun AdditionalScreenPreview() {
+    AdditionalScreen()
+}

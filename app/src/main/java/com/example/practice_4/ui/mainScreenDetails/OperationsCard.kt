@@ -15,6 +15,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.practice_4.data.operationCards.Category
 import com.example.practice_4.screens.MainScreen
 import com.example.practice_4.data.operationCards.Operation
 
@@ -52,14 +53,19 @@ fun OperationsCard(data: Operation, modifier: Modifier = Modifier) {
     }
 }
 
-/*@Preview
-@Composable
-fun OperationsCardPreview() {
-    OperationsCard(operationsData, modifier = Modifier)
-}*/
-// TODO у тебя файлик с карточками а превью главного экрана, надо поправить)
 @Preview(showBackground = true, name = "Expanded", device = "spec:width=411dp,height=1200dp")
 @Composable
-fun MainScreenPreview() {
-    MainScreen()
+fun OperationsCardPreview() {
+    OperationsCard(
+        data = Operation(
+            title = "Все операции",
+            subtitle = "Трат в августе",
+            amount = "60 521 ₽",
+            categories = listOf(
+                Category("Продукты", Color(0xFF4CAF50), 0.4f),
+                Category("Развлечения", Color(0xFFFF9800), 0.25f),
+                Category("Транспорт", Color(0xFF2196F3), 0.2f),
+                Category("Одежда", Color(0xFFE91E63), 0.15f)
+            ))
+    )
 }
