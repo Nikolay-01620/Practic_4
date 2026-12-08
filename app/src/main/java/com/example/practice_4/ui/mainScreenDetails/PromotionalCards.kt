@@ -9,7 +9,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.example.practice_4.data.promoCards.promotionalData
+import com.example.practice_4.data.mainScreen.promoCards.promotionalData
 import com.example.practice_4.ui.mainScreenDetails.other.PromoCard
 
 @Composable

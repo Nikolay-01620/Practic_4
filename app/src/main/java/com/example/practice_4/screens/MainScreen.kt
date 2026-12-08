@@ -5,8 +5,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Modifier
 import com.example.practice_4.MainScreenContent
+import com.example.practice_4.data.mainScreen.MainScreenUiState
 
 @Composable
 fun MainScreen() {
@@ -14,7 +14,7 @@ fun MainScreen() {
     // TODO MainScreenContent тут не нужен, у тебя получается бесполезный каскад из элементов,
     //  в 1 месте лежит MainScreenContent, вызывается в другом файле без какой либо дополнительной логики
     MainScreenContent(
-        query = query,
+        uiState = MainScreenUiState(searchValue = ""),
         onQueryChanged = { query = it },
         onSearch = { }
     )

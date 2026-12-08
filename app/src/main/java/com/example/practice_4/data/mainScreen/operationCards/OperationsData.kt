@@ -1,4 +1,4 @@
-package com.example.practice_4.data.operationCards
+package com.example.practice_4.data.mainScreen.operationCards
 
 import androidx.compose.ui.graphics.Color
 

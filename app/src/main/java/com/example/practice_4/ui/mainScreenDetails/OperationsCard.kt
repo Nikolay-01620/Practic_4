@@ -16,7 +16,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.practice_4.screens.MainScreen
-import com.example.practice_4.data.operationCards.Operation
+import com.example.practice_4.data.mainScreen.operationCards.Operation
 
 @Composable
 fun OperationsCard(data: Operation, modifier: Modifier = Modifier) {
