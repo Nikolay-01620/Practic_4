@@ -5,11 +5,14 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
@@ -26,6 +29,12 @@ fun OperationsCard(data: Operation, modifier: Modifier = Modifier) {
         modifier = Modifier
             .width(170.dp)
             .height(115.dp)
+            .shadow(
+                elevation = 8.dp,
+                shape = RoundedCornerShape(16.dp),
+                clip = false
+            ),
+        colors = CardDefaults.cardColors(Color.White)
     ) {
         Column(
             modifier = Modifier
@@ -66,6 +75,7 @@ fun OperationsCardPreview() {
                 Category("Развлечения", Color(0xFFFF9800), 0.25f),
                 Category("Транспорт", Color(0xFF2196F3), 0.2f),
                 Category("Одежда", Color(0xFFE91E63), 0.15f)
-            ))
+            )
+        )
     )
 }
