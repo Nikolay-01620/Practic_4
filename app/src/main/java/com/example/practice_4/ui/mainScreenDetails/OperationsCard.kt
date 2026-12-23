@@ -1,5 +1,6 @@
 package com.example.practice_4.ui.mainScreenDetails
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -39,25 +40,16 @@ fun OperationsCard(data: Operation, modifier: Modifier = Modifier) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(top = 10.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
+                .padding(horizontal = 16.dp, vertical = 12.dp),
         ) {
+            Text(text = data.title, fontSize = 18.sp, fontWeight = FontWeight.Bold)
             Text(
-                text = data.title,
-                fontSize = 18.sp,
-                fontWeight = FontWeight.Bold
-            )
-            Text(
+                modifier = Modifier.padding(top = 12.dp),
                 text = data.subtitle,
                 fontSize = 14.sp,
                 color = Color.Gray
             )
-            Text(
-                text = data.amount,
-                fontSize = 24.sp,
-                fontWeight = FontWeight.Bold,
-                //modifier = Modifier.padding(top = 8.dp)
-            )
+            Text(text = data.amount, fontSize = 24.sp, fontWeight = FontWeight.Bold)
         }
     }
 }
