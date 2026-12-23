@@ -1,4 +1,4 @@
-package com.example.practice_4
+package com.example.practice_4.navigation
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Icon
@@ -17,7 +17,6 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
-import com.example.practice_4.data.Destination
 import com.example.practice_4.screens.ChatScreen
 import com.example.practice_4.screens.CityScreen
 import com.example.practice_4.screens.MainScreen

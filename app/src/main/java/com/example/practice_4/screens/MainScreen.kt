@@ -14,6 +14,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.practice_4.data.MainScreenUiState
@@ -23,6 +24,7 @@ import com.example.practice_4.ui.mainScreenDetails.AccountCard
 import com.example.practice_4.ui.mainScreenDetails.BonusCard
 import com.example.practice_4.ui.mainScreenDetails.OperationsCard
 import com.example.practice_4.ui.mainScreenDetails.PromotionalCards
+import com.example.practice_4.ui.mainScreenDetails.QuickActions
 import com.example.practice_4.ui.mainScreenDetails.other.SearchBar
 import com.example.practice_4.ui.mainScreenDetails.other.TopBar
 import com.example.practice_4.ui.theme.Practice_4Theme
@@ -39,21 +41,28 @@ fun MainScreen(
 
     var uiState by remember { mutableStateOf(MainScreenUiState.empty()) }
 
-    Column(
-        modifier = Modifier.padding(start = 10.dp, end = 10.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
-    ) {
+    Surface(modifier = Modifier.fillMaxSize(), color = Color(0xFFF5F5F5)) {
+        Column(
+            modifier = Modifier
+                .padding(start = 10.dp, end = 10.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp),
+        ) {
 
-        TopBar()
-        SearchBar(query = uiState.searchValue, onQueryChanged = onQueryChanged, onSearch = {})
-        PromotionalCards()
+            TopBar()
+            SearchBar(query = uiState.searchValue, onQueryChanged = onQueryChanged, onSearch = {})
+            PromotionalCards()
 
-        Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
 
-            OperationsCard(operationsData)
-            BonusCard(mockBonusData)
+                OperationsCard(operationsData)
+                BonusCard(mockBonusData)
+            }
+            QuickActions()
+            AccountCard()
         }
-        AccountCard()
     }
 }
 
@@ -61,12 +70,9 @@ fun MainScreen(
 @Composable
 private fun MainScreenPreview() {
     Practice_4Theme {
-        Surface(modifier = Modifier.fillMaxSize()) {
-            MainScreen(
-                onQueryChanged = {},
-                onSearch = {}
-            )
-        }
+        MainScreen(
+            onQueryChanged = {},
+            onSearch = {})
     }
 }
 
